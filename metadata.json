@@ -1,0 +1,6 @@
+{
+  "name": "KaalChakra",
+  "description": "See real-time cosmic clock (Gregorian & Islamic Hijri) and explore the future using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
